@@ -1,5 +1,5 @@
 # Startex web scraper
-scraper models don't manage tables in database. This is the task of site models. It is necessary to synchronize the site and scraper models when they change
+Scraper models don't manage tables in database. This is the task of site models. It is necessary to synchronize the site and scraper models when they change
 
 ## docker usage
 ```shell
